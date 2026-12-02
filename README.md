@@ -65,7 +65,7 @@ Each person still runs `/super-productivity:sp-setup` once on their own machine.
 
 ### sp-cli
 
-The plugin puts `sp-cli` on Claude's path. Commands: `list`, `add`, `update`, `done`, `undone`, `delete`, `show`, `repeat`, `projects`, `tags`, `review`, `log`, `add-project`, `add-tag`, `links`, `bridge-plugin`, `selftest`, `ensure`. Run `sp-cli -h` for details.
+The plugin puts `sp-cli` on Claude's path. Commands: `list`, `add`, `update`, `done`, `undone`, `delete`, `show`, `repeat`, `projects`, `tags`, `review`, `log`, `add-project`, `add-tag`, `links`, `bridge-plugin`, `selftest`, `ensure`. Run `sp-cli -h` for details. On Windows, `bin/sp-cli.cmd` lets PowerShell and cmd run it; without it, Windows asks which app should open the extensionless wrapper.
 
 `sp-cli add` skips duplicates. When the first note line is a link that an earlier task already used, it prints that task's id and creates nothing.
 
